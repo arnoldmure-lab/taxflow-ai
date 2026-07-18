@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="TaxFlow AI guides taxpayers through registration and digital tax payment, then prepares structured handoffs for human review."
+    />
+    <title>TaxFlow AI — Secure tax guidance</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="TaxFlow AI home">
+          <span class="brand-mark" aria-hidden="true">TF</span>
+          <span>TaxFlow AI</span>
+        </a>
+        <div class="top-actions">
+          <span class="status-dot"><i></i> Prototype</span>
+          <button id="language-toggle" class="ghost-button" type="button">FR</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow" data-copy="eyebrow">Conversational public service</p>
+            <h1 data-copy="headline">Tax services, made clear.</h1>
+            <p class="hero-lead" data-copy="lead">
+              Guided registration and digital-payment support for taxpayers.
+              Simple cases move faster; sensitive cases stay with authorized officers.
+            </p>
+            <div class="trust-row" aria-label="Product safeguards">
+              <span data-copy="guardrail1">No passwords</span>
+              <span data-copy="guardrail2">Synthetic data only</span>
+              <span data-copy="guardrail3">Human validation</span>
+            </div>
+          </div>
+          <div class="impact-card">
+            <p class="impact-label" data-copy="impactLabel">Designed to reduce</p>
+            <div class="impact-grid">
+              <div><strong>01</strong><span data-copy="impact1">Office visits</span></div>
+              <div><strong>02</strong><span data-copy="impact2">Incomplete requests</span></div>
+              <div><strong>03</strong><span data-copy="impact3">Resolution time</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="workspace" aria-label="TaxFlow AI assistant">
+          <aside class="journey-panel">
+            <p class="panel-label" data-copy="chooseJourney">Choose a journey</p>
+            <button class="journey-card active" type="button" data-flow="registration">
+              <span class="journey-icon">ID</span>
+              <span>
+                <strong data-copy="registrationTitle">Register as a taxpayer</strong>
+                <small data-copy="registrationMeta">About 4 minutes</small>
+              </span>
+              <b>→</b>
+            </button>
+            <button class="journey-card" type="button" data-flow="payment">
+              <span class="journey-icon">→</span>
+              <span>
+                <strong data-copy="paymentTitle">Pay a tax obligation</strong>
+                <small data-copy="paymentMeta">About 3 minutes</small>
+              </span>
+              <b>→</b>
+            </button>
+
+            <div class="privacy-note">
+              <span aria-hidden="true">◈</span>
+              <div>
+                <strong data-copy="privacyTitle">Demo safely</strong>
+                <p data-copy="privacyText">
+                  Never enter real identity, tax, banking, password, or authentication data.
+                </p>
+              </div>
+            </div>
+          </aside>
+
+          <section class="assistant-panel">
+            <div class="assistant-header">
+              <div>
+                <p class="panel-label" data-copy="guidedAssistant">Guided assistant</p>
+                <h2 id="flow-title">Taxpayer registration</h2>
+              </div>
+              <span id="engine-badge" class="engine-badge">Guided demo</span>
+            </div>
+
+            <div id="progress-wrap" class="progress-wrap">
+              <div class="progress-meta">
+                <span id="progress-label">Step 1 of 5</span>
+                <span id="progress-percent">20%</span>
+              </div>
+              <div class="progress-track"><span id="progress-bar"></span></div>
+            </div>
+
+            <div id="conversation" class="conversation" aria-live="polite"></div>
+            <div id="answers" class="answers"></div>
+
+            <form id="freeform-form" class="freeform-form">
+              <label for="freeform" class="sr-only">Ask TaxFlow AI</label>
+              <input
+                id="freeform"
+                name="message"
+                autocomplete="off"
+                maxlength="500"
+                data-copy-placeholder="questionPlaceholder"
+                placeholder="Ask a general question about this step…"
+              />
+              <button type="submit" data-copy-aria="sendQuestion" aria-label="Send question">↑</button>
+            </form>
+            <p class="microcopy" data-copy="microcopy">
+              Guidance only. Configured rules and officer review prevail over AI suggestions.
+            </p>
+          </section>
+
+          <aside id="case-panel" class="case-panel">
+            <div class="case-head">
+              <p class="panel-label" data-copy="caseSummary">Case summary</p>
+              <span id="case-status" class="case-status">In progress</span>
+            </div>
+            <dl id="case-fields" class="case-fields">
+              <div><dt data-copy="journey">Journey</dt><dd id="summary-journey">Registration</dd></div>
+              <div><dt data-copy="profile">Profile</dt><dd id="summary-profile">Not provided</dd></div>
+              <div><dt data-copy="readiness">Readiness</dt><dd id="summary-readiness">Checking</dd></div>
+            </dl>
+            <div class="checklist">
+              <p class="panel-label" data-copy="controls">Controls</p>
+              <ul id="control-list">
+                <li><span>✓</span><span data-copy="control1">No sensitive credentials requested</span></li>
+                <li><span>✓</span><span data-copy="control2">Human decision authority preserved</span></li>
+                <li><span>•</span><span data-copy="control3">Required information being checked</span></li>
+              </ul>
+            </div>
+            <button id="restart" class="secondary-button" type="button" data-copy="restart">
+              Restart journey
+            </button>
+          </aside>
+        </section>
+
+        <section class="how-it-works">
+          <p class="eyebrow" data-copy="governedEyebrow">Governed by design</p>
+          <h2 data-copy="governedTitle">AI assists. Officers decide.</h2>
+          <div class="steps-grid">
+            <article><span>01</span><h3 data-copy="step1Title">Understand</h3><p data-copy="step1Text">Identify the taxpayer’s intent in plain language.</p></article>
+            <article><span>02</span><h3 data-copy="step2Title">Guide</h3><p data-copy="step2Text">Ask only the questions relevant to the selected journey.</p></article>
+            <article><span>03</span><h3 data-copy="step3Title">Structure</h3><p data-copy="step3Text">Turn unresolved conversations into actionable cases.</p></article>
+            <article><span>04</span><h3 data-copy="step4Title">Review</h3><p data-copy="step4Text">Keep binding tax decisions with authorized officials.</p></article>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>TaxFlow AI · OpenAI Build Week 2026</p>
+        <p data-copy="footerNote">Fictional rules and synthetic demonstration data only.</p>
+      </footer>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>

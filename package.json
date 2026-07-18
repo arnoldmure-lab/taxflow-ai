@@ -1,0 +1,11 @@
+{
+  "name": "taxflow-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-server.mjs && rm -rf dist && mkdir -p dist/server dist/.openai && cp index.html app.js styles.css dist/ && cp server/index.js dist/server/index.js && cp .openai/hosting.json dist/.openai/hosting.json",
+    "check": "node --check app.js && node --check scripts/build-server.mjs && node --check scripts/dev.mjs",
+    "dev": "node scripts/dev.mjs"
+  }
+}
